@@ -108,7 +108,7 @@ int main (int argc, char *argv[]) {
 
         case 4:
             if (contE == 0) {
-                printf("No hay estudiantes registrados.\n");
+                printf("No hay estudiantes registrados.\n")Ñ
                 break;
             }
             printf("\n------ Promedios por asignatura ------\n");
@@ -135,6 +135,7 @@ int main (int argc, char *argv[]) {
             printf("\n------ Calificacion mas alta y baja por estudiante ------\n");
             printf("%-20s %-10s %-10s\n", "Nombre", "Alta", "Baja");
             printf("----------------------------------------\n");
+            printf("hola");
 
             for (int estudiante = 0; estudiante < contE; estudiante++)
             {
